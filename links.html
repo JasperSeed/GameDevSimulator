@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Game Dev Simulator | Links</title>
-  <meta name="description" content="Get Game Dev Simulator on Meta Quest Store and Steam.">
+  <title>Jasper Seed | Links</title>
+  <meta name="description" content="Download On The Ropes and Game Dev Simulator on the Meta Quest Store.">
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -38,14 +38,15 @@
       flex-direction: column;
       align-items: center;
       text-align: center;
-      gap: 40px;
+      gap: 80px;
     }
 
-    .logo img {
-      max-width: 360px;
+    .game {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
       width: 100%;
-      height: auto;
-      filter: drop-shadow(0 4px 20px rgba(0, 0, 0, 0.5));
     }
 
     .heading {
@@ -55,35 +56,19 @@
       text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
     }
 
-    .badges {
-      display: flex;
-      gap: 20px;
-      align-items: center;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .store-badge {
+    .game-link {
       display: inline-block;
       transition: transform 0.2s ease, opacity 0.2s ease;
     }
-    .store-badge:hover {
+    .game-link:hover {
       transform: scale(1.06);
       opacity: 0.9;
     }
-    .store-badge img {
-      height: 112px;
-      width: auto;
-      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.4));
-    }
-
-    .coming-soon-badge {
-      display: inline-block;
-    }
-    .coming-soon-badge img {
-      height: 28px;
-      width: auto;
-      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.4));
+    .game-link img {
+      max-width: 360px;
+      width: 100%;
+      height: auto;
+      filter: drop-shadow(0 4px 20px rgba(0, 0, 0, 0.5));
     }
 
     .contact {
@@ -93,20 +78,11 @@
       border-top: 1px solid rgba(255, 255, 255, 0.15);
       width: 100%;
     }
-    .contact a {
-      color: #fff;
-      text-decoration: none;
-      opacity: 0.9;
-    }
-    .contact a:hover {
-      opacity: 1;
-      text-decoration: underline;
-    }
 
     @media (max-width: 480px) {
       .heading { font-size: 1.4rem; }
-      .logo img { max-width: 260px; }
-      .container { padding: 40px 16px 30px; gap: 30px; }
+      .game-link img { max-width: 260px; }
+      .container { padding: 40px 16px 30px; gap: 60px; }
     }
   </style>
 </head>
@@ -116,30 +92,19 @@
 
   <div class="container">
 
-    <div class="logo">
-      <img src="images/logo.png" alt="Game Dev Simulator">
-    </div>
-
-    <h1 class="heading">Available now on Steam and the Meta Store:</h1>
-
-    <div class="badges">
-      <a class="store-badge" href="https://store.steampowered.com/app/4546050/Game_Dev_Simulator/" target="_blank" rel="noopener">
-        <img src="images/steam-logo.png" alt="Get it on Steam">
-      </a>
-      <a class="store-badge" href="https://www.meta.com/en-gb/experiences/game-dev-simulator/24800421029576599/" target="_blank" rel="noopener">
-        <img src="images/meta-quest-logo.png" alt="Get it on Meta Quest Store">
+    <div class="game">
+      <h1 class="heading">Download On The Ropes:</h1>
+      <!-- TODO: replace # with the On The Ropes Meta store URL once it's live -->
+      <a class="game-link" href="#" target="_blank" rel="noopener">
+        <img src="images/ontheropes-logo.png" alt="On The Ropes">
       </a>
     </div>
 
-    <p class="heading">Coming soon to:</p>
-
-    <div class="badges">
-      <span class="coming-soon-badge">
-        <img src="images/playstation.png" alt="PlayStation">
-      </span>
-      <span class="coming-soon-badge">
-        <img src="images/pico.png" alt="Pico">
-      </span>
+    <div class="game">
+      <h2 class="heading">Download Game Dev Simulator:</h2>
+      <a class="game-link" href="https://www.meta.com/en-gb/experiences/game-dev-simulator/24800421029576599/" target="_blank" rel="noopener">
+        <img src="images/logo.png" alt="Game Dev Simulator">
+      </a>
     </div>
 
     <div class="contact">
